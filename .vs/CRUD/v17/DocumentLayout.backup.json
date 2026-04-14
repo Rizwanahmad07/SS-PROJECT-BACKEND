@@ -1,0 +1,387 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|c:\\users\\mdriz\\source\\repos\\crud\\crud\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|solutionrelative:crud\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|c:\\users\\mdriz\\source\\repos\\crud\\crud\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|solutionrelative:crud\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|c:\\users\\mdriz\\source\\repos\\crud\\crud\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|solutionrelative:crud\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|c:\\users\\mdriz\\source\\repos\\crud\\crud\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|solutionrelative:crud\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|c:\\users\\mdriz\\source\\repos\\crud\\crud\\models\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|solutionrelative:crud\\models\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|c:\\users\\mdriz\\source\\repos\\crud\\crud\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|solutionrelative:crud\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|c:\\users\\mdriz\\source\\repos\\crud\\crud\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|solutionrelative:crud\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|c:\\users\\mdriz\\source\\repos\\crud\\crud\\controllers\\districtcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|solutionrelative:crud\\controllers\\districtcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|c:\\users\\mdriz\\source\\repos\\crud\\crud\\models\\district.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|solutionrelative:crud\\models\\district.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|c:\\users\\mdriz\\source\\repos\\crud\\crud\\models\\states.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|solutionrelative:crud\\models\\states.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|c:\\users\\mdriz\\source\\repos\\crud\\crud\\models\\country.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|solutionrelative:crud\\models\\country.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|c:\\users\\mdriz\\source\\repos\\crud\\crud\\controllers\\searchingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|solutionrelative:crud\\controllers\\searchingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|c:\\users\\mdriz\\source\\repos\\crud\\crud\\crud.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|solutionrelative:crud\\crud.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|c:\\users\\mdriz\\source\\repos\\crud\\crud\\controllers\\countrycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|solutionrelative:crud\\controllers\\countrycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|c:\\users\\mdriz\\source\\repos\\crud\\crud\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|solutionrelative:crud\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|c:\\users\\mdriz\\source\\repos\\crud\\crud\\models\\language.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|solutionrelative:crud\\models\\language.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|c:\\users\\mdriz\\source\\repos\\crud\\crud\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|solutionrelative:crud\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|c:\\users\\mdriz\\source\\repos\\crud\\crud\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|solutionrelative:crud\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|c:\\users\\mdriz\\source\\repos\\crud\\crud\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|solutionrelative:crud\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|c:\\users\\mdriz\\source\\repos\\crud\\crud\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|solutionrelative:crud\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|c:\\users\\mdriz\\source\\repos\\crud\\crud\\controllers\\languagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|solutionrelative:crud\\controllers\\languagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|c:\\users\\mdriz\\source\\repos\\crud\\crud\\migrations\\20260411102749_addstudenttable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F71D882-668B-4944-BD7A-A463230541FF}|CRUD\\CRUD.csproj|solutionrelative:crud\\migrations\\20260411102749_addstudenttable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "CRUD\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "CRUD\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAqwEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T05:04:13.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "CRUD\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "CRUD\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T05:01:08.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "CRUD\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "CRUD\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T06:20:20.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Models\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "CRUD\\Models\\LoginDTO.cs",
+              "ToolTip": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Models\\LoginDTO.cs",
+              "RelativeToolTip": "CRUD\\Models\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T06:19:55.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Models\\User.cs",
+              "RelativeDocumentMoniker": "CRUD\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Models\\User.cs",
+              "RelativeToolTip": "CRUD\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T06:18:38.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SearchingController.cs",
+              "DocumentMoniker": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Controllers\\SearchingController.cs",
+              "RelativeDocumentMoniker": "CRUD\\Controllers\\SearchingController.cs",
+              "ToolTip": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Controllers\\SearchingController.cs",
+              "RelativeToolTip": "CRUD\\Controllers\\SearchingController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T08:41:04.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CountryController.cs",
+              "DocumentMoniker": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Controllers\\CountryController.cs",
+              "RelativeDocumentMoniker": "CRUD\\Controllers\\CountryController.cs",
+              "ToolTip": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Controllers\\CountryController.cs",
+              "RelativeToolTip": "CRUD\\Controllers\\CountryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T10:38:27.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20260411102749_AddStudentTable.cs",
+              "DocumentMoniker": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Migrations\\20260411102749_AddStudentTable.cs",
+              "RelativeDocumentMoniker": "CRUD\\Migrations\\20260411102749_AddStudentTable.cs",
+              "ToolTip": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Migrations\\20260411102749_AddStudentTable.cs",
+              "RelativeToolTip": "CRUD\\Migrations\\20260411102749_AddStudentTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T10:27:49.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "CRUD\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "CRUD\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAkwC8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T10:27:03.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "CRUD\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Models\\Student.cs",
+              "RelativeToolTip": "CRUD\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T10:15:17.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "CRUD\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "CRUD\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T18:52:28.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "CRUD\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Models\\Customer.cs",
+              "RelativeToolTip": "CRUD\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T18:17:14.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DistrictController.cs",
+              "DocumentMoniker": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Controllers\\DistrictController.cs",
+              "RelativeDocumentMoniker": "CRUD\\Controllers\\DistrictController.cs",
+              "ToolTip": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Controllers\\DistrictController.cs",
+              "RelativeToolTip": "CRUD\\Controllers\\DistrictController.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAmwG8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T12:03:26.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "District.cs",
+              "DocumentMoniker": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Models\\District.cs",
+              "RelativeDocumentMoniker": "CRUD\\Models\\District.cs",
+              "ToolTip": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Models\\District.cs",
+              "RelativeToolTip": "CRUD\\Models\\District.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T09:47:54.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "States.cs",
+              "DocumentMoniker": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Models\\States.cs",
+              "RelativeDocumentMoniker": "CRUD\\Models\\States.cs",
+              "ToolTip": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Models\\States.cs",
+              "RelativeToolTip": "CRUD\\Models\\States.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T09:23:37.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Country.cs",
+              "DocumentMoniker": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Models\\Country.cs",
+              "RelativeDocumentMoniker": "CRUD\\Models\\Country.cs",
+              "ToolTip": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Models\\Country.cs",
+              "RelativeToolTip": "CRUD\\Models\\Country.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T14:51:32.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LanguageController.cs",
+              "DocumentMoniker": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Controllers\\LanguageController.cs",
+              "RelativeDocumentMoniker": "CRUD\\Controllers\\LanguageController.cs",
+              "ToolTip": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Controllers\\LanguageController.cs",
+              "RelativeToolTip": "CRUD\\Controllers\\LanguageController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T08:17:01.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CRUD.csproj",
+              "DocumentMoniker": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\CRUD.csproj",
+              "RelativeDocumentMoniker": "CRUD\\CRUD.csproj",
+              "ToolTip": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\CRUD.csproj",
+              "RelativeToolTip": "CRUD\\CRUD.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-07T07:23:36.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\appsettings.json",
+              "RelativeDocumentMoniker": "CRUD\\appsettings.json",
+              "ToolTip": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\appsettings.json",
+              "RelativeToolTip": "CRUD\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-07T07:15:33.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Program.cs",
+              "RelativeDocumentMoniker": "CRUD\\Program.cs",
+              "ToolTip": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Program.cs",
+              "RelativeToolTip": "CRUD\\Program.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAqwFwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T07:09:34.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CRUD\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "CRUD\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAqwEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T07:07:26.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Language.cs",
+              "DocumentMoniker": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Models\\Language.cs",
+              "RelativeDocumentMoniker": "CRUD\\Models\\Language.cs",
+              "ToolTip": "C:\\Users\\mdriz\\Source\\Repos\\CRUD\\CRUD\\Models\\Language.cs",
+              "RelativeToolTip": "CRUD\\Models\\Language.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T07:05:21.328Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
